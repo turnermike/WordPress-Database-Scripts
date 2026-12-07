@@ -1,5 +1,5 @@
 # Local configuration and database dumps
-wp-config*.php*
+# wp-config*.php*
 .env
 .env.*
 *.sql
