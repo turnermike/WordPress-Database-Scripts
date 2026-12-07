@@ -1,0 +1,23 @@
+# Local configuration and database dumps
+wp-config*.php*
+.env
+.env.*
+*.sql
+*.sql.*
+
+# WordPress installation files
+/wp-admin/
+/wp-content/
+/wp-includes/
+/*.php
+/license.txt
+/readme.html
+/robots.txt
+/sitemap.xml
+/xmlrpc.php
+/.htaccess
+
+# macOS metadata
+.DS_Store
+
+wp-config.php.*
